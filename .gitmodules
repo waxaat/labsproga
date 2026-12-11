@@ -1,0 +1,3 @@
+[submodule "lab10_modules"]
+	path = lab10_modules
+	url = https://github.com/waxaat/lab10_modules.git
